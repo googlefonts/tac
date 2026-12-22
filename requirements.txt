@@ -97,7 +97,7 @@ resvg-cli==0.22.0.post3
 rich==13.7.0
 rstr==3.2.2
 selenium==4.18.1
-sh==2.0.6
+sh==2.2.4
 shaperglot==0.4.2
 six==1.16.0
 skia-pathops==0.8.0.post1
